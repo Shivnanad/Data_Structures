@@ -13,17 +13,17 @@ This repository contains Data Structures laboratory programs implemented using t
 
 | No. | Program Description | Source File |
 |---|---|---|
-| 01 | Stack Operations Using Array | `01_stack_operations.c` |
-| 02 | Infix to Postfix Conversion Using Stack | `02_infix_to_postfix.c` |
-| 03(a) | Linear Queue Using Array | `03_queue_operations.c` |
-| 03(b) | Circular Queue Using Array | `03b_circular_queue.c` |
-| 04 | Singly Linked List – Insertion Operations | `04_sll_insertion.c` |
-| 05 | Singly Linked List – Deletion Operations | `05_sll_deletion.c` |
-| 06 | Singly Linked List – Sorting, Reversing and Concatenation | `06_sll_sort_reverse_concat.c` |
-| 07 | Doubly Linked List Operations | `07_dll_operations.c` |
-| 08 | Binary Search Tree – Creation and Traversals | `08_bst_traversal.c` |
-| 09(a) | Graph Traversal Using Breadth-First Search (BFS) | `09a_graph_bfs.c` |
-| 09(b) | Graph Connectivity Using Depth-First Search (DFS) | `09b_graph_dfs.c` |
+| 1 | Stack Operations Using Array | `01_stack_operations.c` |
+| 2 | Infix to Postfix Conversion Using Stack | `02_infix_to_postfix.c` |
+| 3(a) | Linear Queue Using Array | `03_queue_operations.c` |
+| 3(b) | Circular Queue Using Array | `03b_circular_queue.c` |
+| 4 | Singly Linked List – Insertion Operations | `04_sll_insertion.c` |
+| 5 | Singly Linked List – Deletion Operations | `05_sll_deletion.c` |
+| 6 | Singly Linked List – Sorting, Reversing and Concatenation | `06_sll_sort_reverse_concat.c` |
+| 7 | Doubly Linked List Operations | `07_dll_operations.c` |
+| 8 | Binary Search Tree – Creation and Traversals | `08_bst_traversal.c` |
+| 9a | Graph Traversal Using Breadth-First Search (BFS) | `09a_graph_bfs.c` |
+| 9b | Graph Connectivity Using Depth-First Search (DFS) | `09b_graph_dfs.c` |
 | 10 | Hashing Using Linear Probing | `10_hashing_linear_probing.c` |
 
 ## Concepts Covered
